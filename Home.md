@@ -1,3 +1,1 @@
-Welcome to the kys-pascal wiki!
-
-$$exp(x)$$
+程序相关资料置于此处。
